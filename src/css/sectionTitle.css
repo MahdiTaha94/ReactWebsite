@@ -1,0 +1,32 @@
+.divider-title {
+  text-align: center;
+  margin: 60px 0 40px;
+}
+
+.divider-title h4 {
+  display: inline-block;
+  font-size: 22px;
+  font-weight: 600;
+  color: #045c97;
+  position: relative;
+  padding: 0 20px;
+}
+
+/* optional decorative lines */
+.divider-title h4::before,
+.divider-title h4::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 2px;
+  background: #045c97;
+}
+
+.divider-title h4::before {
+  right: 100%;
+}
+
+.divider-title h4::after {
+  left: 100%;
+}
